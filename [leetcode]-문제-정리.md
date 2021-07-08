@@ -1,4 +1,4 @@
-# programmers 문제 풀이 정리
+# leetcode 문제 풀이 정리
 
 <br>
 
