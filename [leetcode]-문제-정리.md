@@ -1,6 +1,6 @@
 # 🤡 Leetcode 문제 풀이 정리
 ### index
-- [BFS/DFS]()
+- [BFS/DFS](https://github.com/pbg0205/cooper-algorithm/wiki/%5Bleetcode%5D-%EB%AC%B8%EC%A0%9C-%EC%A0%95%EB%A6%AC#bfs--dfs)
 
 
 | 문제 제목 | 문제 풀이 | 문제 링크 | 주제 | 
