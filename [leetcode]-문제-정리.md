@@ -22,6 +22,7 @@
 | 문제 제목 | 문제 풀이 | 문제 링크 | 주제 | 
 |-------- |--------|---------|:-----:|
 | Largest Number | [풀이 링크](https://github.com/pbg0205/cooper-algorithm/blob/main/solved-problem/src/leetcode/largest_number/Solution.java) | [문제 링크](https://leetcode.com/problems/largest-number/) | `정렬` |
+|Sort List|[풀이 링크](https://github.com/pbg0205/cooper-algorithm/blob/main/solved-problem/src/leetcode/sort_list/Solution.java)|[문제 링크](https://leetcode.com/problems/sort-list/)|`병합 정렬`|
 
 <br><br>
 
